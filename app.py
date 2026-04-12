@@ -101,7 +101,7 @@ html, body, [class*="css"] {
 }
 
 .result-correct {
-    background: #e8fff0;
+    background: #5C5C5C;
     border: 3px solid #00c853;
     border-radius: 20px;
     padding: 28px;
@@ -111,7 +111,7 @@ html, body, [class*="css"] {
 }
 
 .result-wrong {
-    background: #e8fff0;
+    background: #5C5C5C;
     border: 3px solid #ff3d00;
     border-radius: 20px;
     padding: 28px;
